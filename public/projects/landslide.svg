@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#0e1c2b"/><stop offset=".55" stop-color="#203c5c"/><stop offset="1" stop-color="#0b111c"/></linearGradient>
+    <linearGradient id="slope" x2="0" y2="1"><stop stop-color="#507ba3"/><stop offset="1" stop-color="#10223a"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#a7d5ff" stop-opacity=".42"/><stop offset="1" stop-color="#a7d5ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c5dcf3" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="900" height="520" fill="url(#sky)"/>
+  <rect width="900" height="520" fill="url(#grid)"/>
+  <circle cx="710" cy="104" r="205" fill="url(#sun)"/>
+  <g fill="none" stroke="#abcaf0" stroke-opacity=".2">
+    <path d="M-50 180C130 65 235 220 395 126S680 55 950 132"/>
+    <path d="M-60 202C130 87 235 242 395 148S680 77 960 154"/>
+    <path d="M-70 224C130 109 235 264 395 170S680 99 970 176"/>
+    <path d="M-80 246C130 131 235 286 395 192S680 121 980 198"/>
+  </g>
+  <path d="M0 389 148 179l102 127 171-208 176 233 126-158 177 205v142H0Z" fill="url(#slope)"/>
+  <path d="m0 443 205-151 112 102 176-149 170 153 126-91 111 79v134H0Z" fill="#0d1b2a" opacity=".92"/>
+  <path d="M528 372c72-25 129-48 188-115" fill="none" stroke="#59b6ff" stroke-width="3" stroke-dasharray="7 9" opacity=".9"/>
+  <g fill="#59b6ff"><circle cx="548" cy="364" r="5"/><circle cx="630" cy="322" r="5"/><circle cx="716" cy="257" r="7"/></g>
+  <circle cx="716" cy="257" r="18" fill="none" stroke="#59b6ff" stroke-opacity=".5"/>
+  <g fill="#cbdcf0" fill-opacity=".72" font-family="monospace" font-size="12">
+    <text x="34" y="46">TERRAIN / 30.31° N</text><text x="34" y="66" opacity=".55">SUSCEPTIBILITY MAP</text>
+    <text x="735" y="468">RISK  <tspan fill="#59b6ff">MODERATE</tspan></text>
+  </g>
+  <path d="M30 82h82M30 82v28M870 438h-82M870 438v-28" fill="none" stroke="#59b6ff" stroke-opacity=".55"/>
+</svg>

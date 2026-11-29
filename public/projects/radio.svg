@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#152a40"/><stop offset=".55" stop-color="#0d1b2b"/><stop offset="1" stop-color="#070d15"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#59b6ff" stop-opacity=".2"/><stop offset="1" stop-color="#59b6ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="disc" x2="1" y2="1"><stop stop-color="#a98452"/><stop offset=".5" stop-color="#594b35"/><stop offset="1" stop-color="#c29a61"/></linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <circle cx="465" cy="260" r="300" fill="url(#halo)"/>
+  <path d="M0 368 148 284l128 76 150-123 170 117 138-83 166 75v174H0Z" fill="#0d1c2b"/>
+  <path d="M0 418 156 335l113 52 157-94 168 104 144-78 162 56v145H0Z" fill="#080e18" opacity=".9"/>
+  <g fill="none" stroke="#91b5dc" stroke-opacity=".22">
+    <path d="M40 104h92m-46-46v92M767 88h82m-41-41v82"/>
+    <circle cx="130" cy="382" r="74"/><circle cx="130" cy="382" r="91"/><circle cx="130" cy="382" r="108"/>
+  </g>
+  <g transform="translate(327 83)">
+    <rect width="246" height="300" rx="27" fill="#0e131d" stroke="#ad8757" stroke-width="5"/>
+    <rect x="17" y="18" width="212" height="264" rx="18" fill="#1a202a"/>
+    <circle cx="123" cy="123" r="83" fill="url(#disc)" stroke="#d7b17a" stroke-opacity=".72" stroke-width="2"/>
+    <circle cx="123" cy="123" r="69" fill="none" stroke="#241f17" stroke-opacity=".55"/>
+    <circle cx="123" cy="123" r="52" fill="none" stroke="#241f17" stroke-opacity=".55"/>
+    <circle cx="123" cy="123" r="34" fill="#111e2c" stroke="#59b6ff" stroke-opacity=".75" stroke-width="2"/>
+    <circle cx="123" cy="123" r="6" fill="#59b6ff"/>
+    <path d="M174 67 132 114" stroke="#d8d0b1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M44 226h158" stroke="#59b6ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 243h112" stroke="#83a2c5" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    <circle cx="194" cy="243" r="5" fill="#59b6ff"/>
+  </g>
+  <g fill="none" stroke="#59b6ff" stroke-linecap="round">
+    <path d="M247 248q-28 18 0 36" stroke-width="3" opacity=".65"/><path d="M224 229q-57 37 0 74" stroke-width="3" opacity=".42"/>
+    <path d="M653 248q28 18 0 36" stroke-width="3" opacity=".65"/><path d="M676 229q57 37 0 74" stroke-width="3" opacity=".42"/>
+  </g>
+  <g fill="#dae8fa" font-family="monospace" font-size="12"><text x="38" y="46">PAHADI RADIO</text><text x="38" y="66" opacity=".52">MOUNTAIN FREQUENCIES</text><text x="714" y="468">ON AIR <tspan fill="#59b6ff">●</tspan></text></g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#252d3b"/><stop offset=".45" stop-color="#151d2a"/><stop offset="1" stop-color="#080d16"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#59b6ff" stop-opacity=".19"/><stop offset="1" stop-color="#59b6ff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000" flood-opacity=".42"/></filter>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/><circle cx="475" cy="252" r="300" fill="url(#glow)"/>
+  <g fill="none" stroke="#c0d3e9" stroke-opacity=".14">
+    <path d="M40 100h190M40 116h130M666 396h190M730 412h126"/>
+    <path d="M88 180v230M105 180v132M788 65v178M805 65v120"/>
+  </g>
+  <g filter="url(#shadow)" transform="rotate(4 450 250)">
+    <rect x="310" y="66" width="285" height="390" rx="4" fill="#dddacb"/>
+    <rect x="326" y="82" width="253" height="358" fill="#e8e5d8"/>
+    <text x="344" y="125" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="3" fill="#151c28">DAILY</text>
+    <text x="344" y="164" font-family="Georgia,serif" font-size="30" font-weight="bold" letter-spacing="2" fill="#151c28">SIGNAL</text>
+    <path d="M344 177h218" stroke="#1a202a" stroke-width="3"/>
+    <rect x="344" y="193" width="218" height="110" fill="#45658a"/>
+    <path d="m344 277 53-49 43 31 48-55 74 75v24H344Z" fill="#203c5c"/>
+    <path d="m344 286 73-40 44 31 44-27 57 42v11H344Z" fill="#152a45"/>
+    <rect x="344" y="318" width="137" height="6" rx="3" fill="#252d3b"/><rect x="344" y="333" width="211" height="5" rx="2" fill="#77869b"/>
+    <rect x="344" y="346" width="196" height="5" rx="2" fill="#77869b"/><rect x="344" y="359" width="207" height="5" rx="2" fill="#77869b"/>
+    <text x="363" y="420" font-family="Arial,sans-serif" font-size="31" font-weight="900" letter-spacing="4" fill="#a7443b" transform="rotate(-9 420 410)">VERIFY</text>
+    <path d="M346 386h203" stroke="#9e4339" stroke-width="2" opacity=".7"/>
+  </g>
+  <g transform="translate(640 142)">
+    <rect width="184" height="184" rx="18" fill="#0d1622" fill-opacity=".86" stroke="#7188a7" stroke-opacity=".55"/>
+    <text x="18" y="30" fill="#d2e1f3" font-family="monospace" font-size="11">TEXT ANALYSIS</text>
+    <path d="M24 138 59 102l26 19 34-56 39 42" fill="none" stroke="#59b6ff" stroke-width="3"/>
+    <path d="M24 151h136" stroke="#dae8fa" stroke-opacity=".23"/>
+    <circle cx="119" cy="65" r="5" fill="#59b6ff"/>
+    <text x="20" y="171" fill="#aabbd0" font-family="monospace" font-size="10">CONFIDENCE  <tspan fill="#59b6ff">94.8%</tspan></text>
+  </g>
+  <g fill="#dae8fa" font-family="monospace" font-size="12"><text x="38" y="46">CLAIM CHECK / NLP</text><text x="38" y="66" opacity=".52">SIGNAL VS. NOISE</text></g>
+  <path d="M28 92v-30h30M872 428v30h-30" fill="none" stroke="#59b6ff" stroke-opacity=".55"/>
+</svg>
