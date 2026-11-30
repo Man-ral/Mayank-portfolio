@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { useReducedMotion } from 'framer-motion';
+import { useOpeningActive } from './OpeningExperience';
 
 function terrainGeometry() {
   const geometry = new THREE.BufferGeometry();
@@ -270,6 +271,8 @@ export default function Interactive3DScene({ sceneType, poster, label, hero = fa
   const [canvasReady, setCanvasReady] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const reduceMotion = useReducedMotion();
+  const openingActive = useOpeningActive();
+  const sceneActive = active && !openingActive;
   const splineUrl = useMemo(() => {
     try {
       const url = new URL(splineScene);
@@ -287,6 +290,7 @@ export default function Interactive3DScene({ sceneType, poster, label, hero = fa
   }, []);
 
   useEffect(() => {
+    if (openingActive) return undefined;
     if (hero) return undefined;
     if (!hostRef.current) return undefined;
     if (!('IntersectionObserver' in window)) { setActive(true); return undefined; }
@@ -302,11 +306,16 @@ export default function Interactive3DScene({ sceneType, poster, label, hero = fa
     }, { rootMargin: '180px 0px', threshold: .01 });
     observer.observe(hostRef.current);
     return () => { window.clearTimeout(idleTimer); observer.disconnect(); };
-  }, [hero]);
+  }, [hero, openingActive]);
+
+  useEffect(() => {
+    if (openingActive) setActive(false);
+    else if (hero) setActive(true);
+  }, [openingActive, hero]);
 
   return <div ref={hostRef} className={`interactive-3d-scene${hero ? ' interactive-3d-hero' : ''}`} role="img" aria-label={label || `${sceneType} 3D visualization`}>
     {poster && <img className={`scene-poster${canvasReady ? ' scene-poster-dim' : ''}`} src={poster} alt="" loading="lazy" draggable="false" />}
-    {mounted && active && splineUrl ? <iframe className="spline-scene-frame" src={splineUrl} title={label || `${sceneType} Spline 3D scene`} loading="lazy" tabIndex={-1} aria-hidden="true" /> : mounted && active && <Canvas
+    {mounted && sceneActive && splineUrl ? <iframe className="spline-scene-frame" src={splineUrl} title={label || `${sceneType} Spline 3D scene`} loading="lazy" tabIndex={-1} aria-hidden="true" /> : mounted && sceneActive && <Canvas
       className="scene-canvas"
       dpr={isMobile ? 1 : hero ? [1,1.5] : [1,1.2]}
       frameloop={reduceMotion ? 'demand' : 'always'}

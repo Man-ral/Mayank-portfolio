@@ -56,3 +56,30 @@ html{scrollbar-color:var(--accent-2) var(--bg);scrollbar-width:thin}::-webkit-sc
 @media(max-width:900px){.technology-mark-logo{width:clamp(28px,var(--mark-size),48px);height:clamp(28px,var(--mark-size),48px)}}
 @media(max-width:600px){.technology-mark:nth-child(n+6){display:none}.technology-mark:nth-child(1){left:7%;top:15%}.technology-mark:nth-child(2){left:83%;top:31%}.technology-mark:nth-child(3){left:9%;top:77%}.technology-mark:nth-child(4){left:84%;top:87%}.technology-mark:nth-child(5){left:47%;top:58%}.technology-mark-logo{width:clamp(24px,var(--mark-size),40px);height:clamp(24px,var(--mark-size),40px)}}
 @media(prefers-reduced-motion:reduce){.technology-mark{transform:translate3d(0,0,0)!important;will-change:auto}.technology-mark-drift{animation:none;opacity:var(--mark-opacity);transform:none;will-change:auto}.technology-mark-spin{animation:none!important;transform:none!important;will-change:auto}}
+
+/* Project cards use a single click to reveal details while keeping each scene on the front. */
+.project-card{height:390px;overflow:visible;perspective:1200px;transform-style:preserve-3d!important;cursor:pointer;outline:none}
+.project-card-featured{height:430px}
+.project-card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.project-card:hover{transform:none}
+.project-flipper{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .68s cubic-bezier(.2,.72,.2,1)}
+.project-card.is-flipped .project-flipper{transform:rotateY(180deg)}
+.project-face{position:absolute;inset:0;overflow:hidden;border:1px solid var(--line);border-radius:7px;background:var(--surface);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 12px 35px rgba(0,0,0,.18)}
+.project-front{display:flex;flex-direction:column}
+.project-front .project-image{position:relative;flex:1;min-height:0;height:auto!important}
+.project-front-title{padding:14px 18px 17px;border-top:1px solid var(--line);background:var(--surface)}
+.project-front-title>span{font:8px 'DM Mono',monospace;letter-spacing:.12em;color:var(--muted)}
+.project-front-title h3{font:700 20px 'Manrope',sans-serif;letter-spacing:-.04em;margin:5px 0 0}
+.project-flip-hint{position:absolute;right:13px;bottom:13px;z-index:4;padding:7px 9px;border:1px solid rgba(160,185,220,.22);background:rgba(5,7,10,.72);color:rgba(225,237,252,.8);font:8px 'DM Mono',monospace;letter-spacing:.08em;pointer-events:none}
+.project-back{transform:rotateY(180deg);display:flex;flex-direction:column;align-items:flex-start;padding:clamp(20px,3vw,32px);cursor:pointer}
+.project-back .project-type{font:8px 'DM Mono',monospace;letter-spacing:.12em;color:var(--muted)}
+.project-back h3{font:700 clamp(20px,2.3vw,26px) 'Manrope',sans-serif;letter-spacing:-.04em;margin:12px 0 10px}
+.project-back>p{font-size:12px;line-height:1.7;color:var(--muted);margin:0;max-width:540px}
+.project-back .tags{margin-top:18px;gap:6px}
+.project-back .tags span{font-size:8px;padding:6px 7px}
+.project-back .project-actions{justify-content:flex-start;margin-top:auto;padding-top:18px}
+.project-back-hint{margin-top:15px;color:var(--muted);font:8px 'DM Mono',monospace;letter-spacing:.1em}
+.project-back .project-github,.project-back .project-demo{cursor:pointer}
+@media(max-width:900px){.project-card,.project-card-featured{height:390px}.project-back{padding:22px}}
+@media(max-width:640px){.project-card,.project-card-featured{height:330px;margin-bottom:16px}.project-front-title{padding:12px 15px 14px}.project-front-title h3{font-size:18px}.project-back{padding:19px}.project-back h3{font-size:21px;margin:8px 0}.project-back>p{font-size:11px;line-height:1.55}.project-back .tags{margin-top:13px}.project-back .project-actions{padding-top:12px}}
+@media(prefers-reduced-motion:reduce){.project-flipper{transition-duration:.01ms}}
